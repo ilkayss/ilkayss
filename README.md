@@ -1,7 +1,6 @@
 <h1 align="center">Hi 👋, I'm Ahmet Ilkay</h1>
 <h3 align="center">A passionate embedded system developer from Turkiye</h3>
 
-- 🌱 I’m currently learning **STM32F407VG Discovery Board**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
